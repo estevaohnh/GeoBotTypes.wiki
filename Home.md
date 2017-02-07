@@ -1,6 +1,6 @@
 # SPECIES TRAITS
 ## Biotypes 
-Based in the Raunkjaer classification (1905), adapted by Mueller Dombois & Ellenberg (1974), Rivas-Martínez (2005), Rivas-Martínez et al. (2007), etc.
+Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Dombois (1967), Rivas-Martínez (2005), Rivas-Martínez et al. (2007), etc., and our considerations
 
 ### PEZOPHYTIA: Terrestrial biotypes - with or without(*) their own support.
 | Biotypes | Sub-types | Definition |
@@ -43,32 +43,35 @@ Based in the Raunkjaer classification (1905), adapted by Mueller Dombois & Ellen
 | | Mesopleustophytes | assimilating organs suspended between the bottom and the water surface. |
 | | Pleustohelophytes | facultative rooted, in unfavorable seasons. |
 
-### Other morphological attributes applicable to the types
+### Other morphological attributes of (mostly) herbaceous plants, applicable to the types/subtypes:
 | Attributes | Definition |
 |------------|------------|
-| Arborescent Forb| Non-graminoid herbs, of large size with stems or/and leaves that persist for several years. |
-| Arborescent Graminoid | Grass plants or similar to them, of large size with stems or/and leaves that persist for several years. |
-| Bulbous | Plants provided with bulbs or tubers. || Caespitose| Herbaceous and lignified plants with fasciculates stems, with common roots, surrounded by leaves forming a tussock. |
-| Caulescent | Herbaceous plants with the largest foliage leaves borne by the middle portion of the stems (e.g. Proto-hemicryptophytes)|
-| Creeping| Plants that creep along the ground as they grow, not rooting.|
+| Bulbous | Plants provided with bulbs or tubers. |
+| Caespitose| Herbaceous and lignified plants with fasciculates stems, with common roots, surrounded by leaves forming a tussock. |
+| Caulescent | ("escapiformes" in Rivas-Martínez, "scapose" in Ellenberg & Mueller-Dombois (1967)) is a misused term in this context, since it is the same as "rosulate", just seen from another perspective (see Raunkiaer, 1934: 49). For us "caulescent" is the correct concept and corresponds to the description that Raunkiaer makes for "Proto-hemicryptophytes" and that can be used for other biotypes) Herbaceous plants with the largest foliage leaves borne by the middle portion of the stems.|
 | Erratic| Terrestrial vascular plants little or nothing ingrained that survives when being displaced. |
 | Fruticose | Plants with stems whose lignification is extended at least to the apexes of the biennial branches. |
-| Parasites| Heterotrophic (or autotrophic, in the case of Viscum) plants that are fed at the expense of the host. |
-| Procumbent | Prostrate woody plants that form tapestries that tend to cover the ground. |
+| Parasites| Heterotrophic (or autotrophic, in the case of _Viscum_) plants that are fed at the expense of the host. |
 | Pulviniform| Plants whose shoots grow dense and tightly giving a hemispherical appearance, that is, of a pad or cushion.|
 | Radicotuberiform| Plants provided with tuberous roots. |
+| Reptant| Plants that creep along the ground as they grow, normally rooting.|
 | Rhizomatous| Plants provided with rhizomes. |
-| Rosulate| Herbaceous plants provided with a rosette of leaves at its base. The aerial elongated portion of the shoot is almost exclusively flower-bearing, i.e. scapous. |
+| Rosulate| Plants provided with a rosette of leaves at its base. The aerial elongated portion of the shoot is almost exclusively flower-bearing, i.e. scapous. |
 | Scandent| Plants with climbing stems by tendrils, aculeans, adventitious roots, voluble stems, etc. |
-| Semi-Rosulate| Herbaceous plants with aerial shoots provided both with leaves and flowers, but the largest and also often the greatest number of them in a basal rosette. |
+| Semi-Rosulate| Plants with aerial shoots provided both with leaves and flowers, but the largest and also often the greatest number of them in a basal rosette. |
 |Semi-suculent| Plants with fleshy stems or leaves.
 | Suculent| Plants with some fleshy stems or leaves.| 
 | Suffruticose| Plants whose stems have limited lignification to their base. |
 
-### ... to woody plants:
-
-|Stunted| Of short stature erect or prostrate, reptant (chaparros, krummholz), whose limited growth is caused by extreme environmental conditions.|
+### ... to (mostly) woody (or herbaceous arborescent) plants:
+| Attributes | Definition |
+|------------|------------|
+| Arborescent Forb| Non-graminoid herbs, of large size with stems or/and leaves that persist for several years. |
+| Arborescent Graminoid | Grass plants or similar to them, of large size with stems or/and leaves that persist for several years. |
 |Caulirosulate| In general with short stipes (<5 m), culminated by a rosette of large single leaves, whose remains usually persist for several years covering the top of the stem; Sometimes the leaves may be semi-succulent or succulent.|
-|Palmoid| In general with long stipes (> 5m), culminated by the inflorescences and by a rosette of large composite leaves palmatiforms or pinnatissects.|
 |Doliform| With woody, domed or barrel-shaped stems, sometimes pachycaul that usually store fluids.|
+|Palmoid| In general with long stipes (> 5m), culminated by the inflorescences and by a rosette of large composite leaves palmatiforms or pinnatissects.|
+|Procumbent| Prostrate woody plants that form tapestries that tend to cover the ground. |
+|Retamoid| Leafless plants or microphyllate with green photosynthesizers stems. |
+|Stunted| Of short stature erect or prostrate, reptant (chaparros, krummholz), whose limited growth is caused by extreme environmental conditions.|
 |Xylopodic| Provided with short, thick and woody trunks sometimes half-buried, from which emerge numerous branches.|
