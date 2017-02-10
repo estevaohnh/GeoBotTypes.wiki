@@ -1,6 +1,6 @@
 # SPECIES TRAITS
 ## Biotypes 
-Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Dombois (1967), Rivas-Martínez (2005), Rivas-Martínez et al. (2007), Kamenetsky,R. (2012) etc., and our considerations
+Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Dombois (1967), Rivas-Martínez (2005), Rivas-Martínez et al. (2007), Kamenetsky,R. (2012) [Geophytes], etc., and our considerations
 
 ### PEZOPHYTIA: Terrestrial biotypes - with or without(*) their own support.
 | Biotypes | Sub-types | Definition |
@@ -9,13 +9,13 @@ Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Do
 | | Winter Therophytes; Summer Therophytes|
 | GEOPHYTES | |Resting buds or shoot-apices buried in the (dry) ground.|
 | | Bulbous; Rhizomatous; Root-tuberiform|
-|Kamenetsky, R. (2012) | Evergreen |Trait dependent on the climatic conditions in the natural habitats. Tropical perennial geophytes do not experience interruptions in natural growth and are practically evergreen / persistent. E.g. _Clivia_ and some _Agapanthus_ spp.|
-|Kamenetsky, R. (2012) | Deciduous | Native from Temperate and Mediterranean zones with thermo- and photoperiodism are mostly deciduous. |
-|Kamenetsky, R. (2012) | Annual Geophytic Organs |That are replaced by a new storage unit every year. Found in _Tulipa_, _Gladioulus_ and _Freesia_ genera.|
-|Kamenetsky, R. (2012) | Perennial Geophytic Organs | Containing parts assembled over several years. Include _Cyclamen_, _Hyacinthus_, _Narcissus_, _Nerine_ ou _Hippeastrum_.|
-|Kamenetsky, R. (2012) | Synathous | Leaves are differentiated before the floral parts, and above-ground foliage is produced before flowering. Many of geophytes, like _Hyacinthus_, _Lilium_, _Narcissus_ e _Tulipa_. This pattern of flowering occurs in spring.|
-|Kamenetsky, R. (2012) | Hysteranthous | Flowering at the end of summer without bearing leaves, which only appear after the first rains, after the flowers have already wilted. E.g. species of _Colchicum_, _Sternbergia_, _Amaryllis_, _Urginea_, _Scilla_, etc..|
-|Kamenetsky, R. (2012) | Protheranthous | The foliage dies down before the flower is produced. E.g. _Boophone haemanthoides_.|
+|(Kamenetsky, R., 2012) | Evergreen |Trait dependent on the climatic conditions in the natural habitats. Tropical perennial geophytes do not experience interruptions in natural growth and are practically evergreen / persistent. E.g. _Clivia_ and some _Agapanthus_ spp.|
+|(Kamenetsky, R., 2012) | Deciduous | Native from Temperate and Mediterranean zones with thermo- and photoperiodism are mostly deciduous. |
+|(Kamenetsky, R., 2012) | Annual Geophytic Organs |That are replaced by a new storage unit every year. Found in _Tulipa_, _Gladioulus_ and _Freesia_ genera.|
+|(Kamenetsky, R., 2012) | Perennial Geophytic Organs | Containing parts assembled over several years. Include _Cyclamen_, _Hyacinthus_, _Narcissus_, _Nerine_ ou _Hippeastrum_.|
+|(Kamenetsky, R., 2012) | Synathous | Leaves are differentiated before the floral parts, and above-ground foliage is produced before flowering. Many of geophytes, like _Hyacinthus_, _Lilium_, _Narcissus_ e _Tulipa_. This pattern of flowering occurs in spring.|
+|(Kamenetsky, R., 2012) | Hysteranthous | Flowering at the end of summer without bearing leaves, which only appear after the first rains, after the flowers have already wilted. E.g. species of _Colchicum_, _Sternbergia_, _Amaryllis_, _Urginea_, _Scilla_, etc..|
+|(Kamenetsky, R., 2012) | Protheranthous | The foliage dies down before the flower is produced. E.g. _Boophone haemanthoides_.|
 | HEMICRYPTOPHYTES | |Resting buds or shoot-apices at (or near) the soil surface. |
 | CAMEPHYTES | |Resting buds or shoot-apices borne on shoots close (above) to the ground. |
 | | Suffruticoses | upright vegetative shoots die in unfavorable seasons.| 
@@ -50,7 +50,7 @@ Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Do
 | | Mesopleustophytes | assimilating organs suspended between the bottom and the water surface. |
 | | Pleustohelophytes | facultative rooted, in unfavorable seasons. |
 
-### Other morphological attributes of (mostly) herbaceous plants, applicable to the types/subtypes:
+### Other morphological attributes of (mostly) herbaceous plants (but also woody), applicable to the types/subtypes:
 | Attributes | Definition |
 |------------|------------|
 |Nano...(thero-, crypto-, hemicripto-, chamae-phytes)| Height <10 cm.|
@@ -63,9 +63,11 @@ Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Do
 |Caespitose| Herbaceous and lignified plants with fasciculates stems, with common roots, surrounded by leaves forming a tussock. |
 |Carnivorous|Plants from low-nutrient habitats, that get food supplement from small insects that catch with very diverse traps.|
 |Caudiciform| That forms a caudex, or a fat, succulent base/trunk/root. Also referred to as 'Fat Plants, or 'Fat-bottomed Plants'.
-| Caulescent | ("escapiformes" in Rivas-Martínez, "scapose" in Ellenberg & Mueller-Dombois (1967)) is a misused term in this context, since it is the same as "rosulate", just seen from another perspective (see Raunkiaer, 1934: 49). For us "caulescent" is the correct concept and corresponds to the description that Raunkiaer makes for "Proto-hemicryptophytes" and that can be used for other biotypes) Herbaceous plants with the largest foliage leaves borne by the middle portion of the stems.|
+|Caulescent | ("escapiformes" in Rivas-Martínez, "scapose" in Ellenberg & Mueller-Dombois (1967)) is a misused term in this context, since it is the same as "rosulate", just seen from another perspective (see Raunkiaer, 1934: 49). For us "caulescent" is the correct concept and corresponds to the description that Raunkiaer makes for "Proto-hemicryptophytes" and that can be used for other biotypes) Herbaceous plants with the largest foliage leaves borne by the middle portion of the stems.|
 |Erratic| Terrestrial vascular plants little or nothing ingrained that survives when being displaced. |
+|Forb| Herbaceous flowering plant that is not a graminoid, i.e. without grass-like features.|
 |Fruticose | Plants with stems whose lignification is extended at least to the apexes of the biennial branches.|
+|Graminoid| Plants, normally herbaceous, with a grass-like morphology, i.e. elongated culms with long, blade-like leaves and little showy inflorescence. Include the families Poaceae (grasses in the strict sense), Cyperaceae (sedges), and Juncaceae (rushes). Some authors also consider _Typha_ spp..|
 |Holomycotroph| Often wrongly called saprophyte. Vascular plants that live on dead organic matter, from which they obtain both the water and the organic and inorganic nutrients they need. They lost the ability to perform photosynthesis. E.g. _Neottia nidus-avis_ .|
 |Parasites| Heterotrophic (or autotrophic, in the case of _Viscum_) plants that are fed at the expense of the host. |
 |Pulviniform| Plants whose shoots grow dense and tightly giving a hemispherical appearance, that is, of a pad or cushion.|
