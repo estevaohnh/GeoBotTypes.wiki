@@ -6,20 +6,26 @@
 | Ecosystems | Definition | Habitat Types | Vegetation types | 
 |------------|------------|---------------|------------------|
 |**1. Mesophites**| or Zonals, in the broad sense, environments adapted to climate and soil parameters||a. Silvícolas,   b. Matagosos, c. Matosos, d. Pratenses |
-|**2. Costeiros** |i.e. Halófilos, ambientes com influência salina, seja pelo solo, água, ou pelo ar, como em Portugal só há em ambientes costeiros, assume-se esta designação mais abrangente | 2.1. de Arribas (Halo-rupestres)|b?, c., d.|
-|||2.2. Dunares (Halo-psamófitos)|(a.), b., c., d.|                                                                             
-|||2.3. Estuarinos (Halo-higrófitos/hidrófitos)|b., c., d.|                                                                     
-|||2.4. Halonitrófitos|b?, c?, d.|
-|**3. Dulçaquícolas**|ou Hidro-higrófitos, i.e. os ambientes aquáticos (substratos inundados que raramente dessecam, mas que podem enxugar temporariamente) e anfíbios (substratos com humidade acrescida ainda que temporariamente possam inundar ou dessecar), pois os subtipos são semelhantes|3.1. Lacustres, Fontinais e Turfosos|c?, d.|
-|||3.2. Ripícolas (lêntico, lótico, reófilo)|a., b., c., d.|
-|||3.3. Palustres/paludosos/pantanosos|a., b., c., d.
-|||3.4. Temporihigrófitos (aluviais, coluviais)|a., b., c., d.
-|**4. Rupestres & Epifíticos** (não halófitos/higrófitos)|ou Rupícolas, i.e. de substratos rochosos e pedregosos diversos, incluindo em fendas mais ou menos terrosas; e em troncos de árvores ou arbustos|4.1. Casmocomofíticos|a., b., c., d.|
+|**II. Rupestres & Epifíticos** (não halófitos/higrófitos)|ou Rupícolas, i.e. de substratos rochosos e pedregosos diversos, incluindo em fendas mais ou menos terrosas; e em troncos de árvores ou arbustos|4.1. Casmocomofíticos|a., b., c., d.|
 |||4.2. Exocomofíticos|d.|
 |||4.3. Saxícolas (pedregoso, blocoso!, cascalhento)|a?, b?, c., d.|
 |||4.4. Epifíticos|a.|
-|**5. Nitrófilos** (não halófitos/higrófitos)|i.e. de ambientes enriquecidos em nitrogénio|5.1. Naturais|b?, c., d.|
+
+|**III. Criófilos**| prados e matos orocriófilos....|
+
+|**IV. Nitrófilos & Sinantrópicos** (não halófitos/higrófitos)|i.e. de ambientes enriquecidos em nitrogénio|5.1. Naturais|b?, c., d.|
 |||5.2. Sinantrópicos|a.,b., c., d.|
+
+|**V. Costeiros** |i.e. Halófilos, ambientes com influência salina, seja pelo solo, água, ou pelo ar, como em Portugal só há em ambientes costeiros, assume-se esta designação mais abrangente | 2.1. de Arribas (Halo-rupestres)|b?, c., d.|
+|||2.2. Dunares (Halo-psamófitos)|(a.), b., c., d.|                                                                             
+|||2.3. Estuarinos (Halo-higrófitos/hidrófitos)|b., c., d.|                                                                     
+|||2.4. Halonitrófitos|b?, c?, d.|
+|**VI. Dulçaquícolas**|ou Hidro-higrófitos, i.e. os ambientes aquáticos (substratos inundados que raramente dessecam, mas que podem enxugar temporariamente) e anfíbios (substratos com humidade acrescida ainda que temporariamente possam inundar ou dessecar), pois os subtipos são semelhantes|3.1. Lacustres, Fontinais e Turfosos|c?, d.|
+|||3.2. Ripícolas (lêntico, lótico, reófilo)|a., b., c., d.|
+|||3.3. Palustres/paludosos/pantanosos|a., b., c., d.
+|||3.4. Temporihigrófitos (aluviais, coluviais)|a., b., c., d.
+
+
 
 Vegetation types - a. Silvícolas,  Florestais ou Boscosos, i.e.,  onde crescem bosques ou galerias arbóreas e/ou arborescentes folhosas (caducas ou perenifólias) ou resinosas;
 b. Matagosos, i.e. onde crescem matagais ou matos altos, subarborescentes, genericamente com altura potencial >(1.5)1.8/2 m, onde se pode já observar um "sub-bosque";
