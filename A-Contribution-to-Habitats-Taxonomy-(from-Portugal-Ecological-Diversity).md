@@ -1,21 +1,23 @@
-# **Type of Biomes** (in Portugal)
-* Temperate Forests
+# PALEARCTIC Realm
+## Terrestrian Biocycle (or Epinocycle) - Surface Level
+### Biochores: Forests and Woodlands, Tall and Low Shrublands and Grasslands
+## **Type of Biomes** (in Portugal)
+* Temperate Broadleaf and Mixed Forests
+* Montane (Subalpine/Alpine) Grasslands and Shrublands
 * Mediterranean Forests and Scrubs
 
 # **Type of Ecosystems**
-| Ecosystems | Definition | Habitat Types | Vegetation types | 
+| Environments | Definition | Habitat Types | Vegetation types | 
 |------------|------------|---------------|------------------|
-|**1. Mesophites**| or Zonals, in the broad sense, environments adapted to climate and soil parameters||a. Silvícolas,   b. Matagosos, c. Matosos, d. Pratenses |
-|**II. Rupestres & Epifíticos** (não halófitos/higrófitos)|ou Rupícolas, i.e. de substratos rochosos e pedregosos diversos, incluindo em fendas mais ou menos terrosas; e em troncos de árvores ou arbustos|4.1. Casmocomofíticos|a., b., c., d.|
+|**1. Mesophytic**| or Zonal, in the broad sense, environments adapted to climate and soil parameters||a. Silvícolas,   b. Matagosos, c. Matosos/de Charneca, d. Pratenses |
+||||
+|**II. Rocky** (não halófitos/higrófitos)|ou Rupícolas, i.e. extremophyle environments - de substratos rochosos e pedregosos diversos, incluindo em fendas mais ou menos terrosas;|4.1. Casmocomofíticos|a., b., c., d.|
 |||4.2. Exocomofíticos|d.|
 |||4.3. Saxícolas (pedregoso, blocoso!, cascalhento)|a?, b?, c., d.|
-|||4.4. Epifíticos|a.|
-
-|**III. Criófilos**| prados e matos orocriófilos....|
-
+||||
+|**III. Cryophilus**| prados e matos orocriófilos....||
 |**IV. Nitrófilos & Sinantrópicos** (não halófitos/higrófitos)|i.e. de ambientes enriquecidos em nitrogénio|5.1. Naturais|b?, c., d.|
 |||5.2. Sinantrópicos|a.,b., c., d.|
-
 |**V. Costeiros** |i.e. Halófilos, ambientes com influência salina, seja pelo solo, água, ou pelo ar, como em Portugal só há em ambientes costeiros, assume-se esta designação mais abrangente | 2.1. de Arribas (Halo-rupestres)|b?, c., d.|
 |||2.2. Dunares (Halo-psamófitos)|(a.), b., c., d.|                                                                             
 |||2.3. Estuarinos (Halo-higrófitos/hidrófitos)|b., c., d.|                                                                     
