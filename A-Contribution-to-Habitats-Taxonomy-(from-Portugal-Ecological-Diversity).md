@@ -1,7 +1,7 @@
 # PALEARCTIC Realm
 ## Terrestrian Biocycle (or Epinocycle) - Surface Level
 ### Biochores: Forests and Woodlands, Tall and Low Shrublands and Grasslands
-## **Type of Biomes** (in Portugal)
+## **Type of Biomes** (in continental Portugal)
 * Temperate Broadleaf and Mixed Forests
 * Montane (Subalpine/Alpine) Grasslands and Shrublands
 * Mediterranean Forests and Scrubs
