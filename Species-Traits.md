@@ -55,7 +55,7 @@ Based in the Raunkjaer classification (1905); adapted by  Ellenberg & Mueller-Do
 |------------|------------|
 |Nano...(thero-, crypto-, hemicripto-, chamae-phytes)| Height <10 cm.|
 |Meso...(thero-, crypto-, hemicripto-, chamae-phytes)| Height 10-30 cm.|
-|Macro...(thero-, crypto-, hemicripto-, chamae-phytes)| Height 3-300 cm.|
+|Macro...(thero-, crypto-, hemicripto-, chamae-phytes)| Height 30-300 cm.|
 |Mega... (thero-, crypto-phytes)| Height >300 cm.|
 |Biennal| Flowering plant that takes two years to complete its biological lifecycle.|
 |Bulbous | Plants provided with bulbs or tubers. |
